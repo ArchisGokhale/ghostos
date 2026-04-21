@@ -1,4 +1,0 @@
-
-> @ghostos/workflow-engine@0.1.0 typecheck C:\Users\archi\OneDrive\Desktop\New folder\packages\workflow-engine
-> tsc -p tsconfig.json --noEmit
-

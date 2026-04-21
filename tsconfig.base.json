@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "paths": {
+      "@ghostos/shared": ["packages/shared/src/index.ts"],
+      "@ghostos/domain": ["packages/domain/src/index.ts"],
+      "@ghostos/workflow-engine": ["packages/workflow-engine/src/index.ts"],
+      "@ghostos/execution": ["packages/execution/src/index.ts"],
+      "@ghostos/storage": ["packages/storage/src/index.ts"]
+    },
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "declaration": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "outDir": "dist"
+  }
+}

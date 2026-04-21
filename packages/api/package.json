@@ -1,0 +1,26 @@
+{
+  "name": "@ghostos/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/server.js",
+  "types": "dist/server.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'lint not configured'",
+    "test": "echo 'no tests yet'"
+  },
+  "dependencies": {
+    "@ghostos/domain": "workspace:*",
+    "@ghostos/execution": "workspace:*",
+    "@ghostos/shared": "workspace:*",
+    "@ghostos/storage": "workspace:*",
+    "@ghostos/workflow-engine": "workspace:*",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0"
+  }
+}
